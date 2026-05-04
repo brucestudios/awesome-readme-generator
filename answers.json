@@ -1,0 +1,10 @@
+{
+  "projectTitle": "Awesome README Generator",
+  "description": "A tool to generate README.md files for projects.",
+  "installation": "npm install",
+  "usage": "node index.js",
+  "license": "MIT",
+  "contributing": "Please read CONTRIBUTING.md for details on our code of conduct, and the process for submitting pull requests.",
+  "tests": "Run npm test",
+  "questions": "If you have any questions, please open an issue or contact me at example@example.com"
+}
